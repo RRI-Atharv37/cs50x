@@ -1,0 +1,11 @@
+sort1 uses: bubble
+
+How do you know?: longest time
+
+sort2 uses: merge
+
+How do you know?: running time ./sort2 [file_name] gives the least amount of real time compared to the other two, and merge sorting is the fastest
+
+sort3 uses: selection
+
+How do you know?: second fastest time

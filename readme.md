@@ -26,7 +26,7 @@ Each folder generally corresponds to a CS50 week, problem set, or assignment. Us
 
 The problem files for each are in a separate text file in the same folder it's present in.
 
-> _All the files in this repository have achieved a **perfect check50 score** and pass all tests at the time of submission._
+_All the files in this repository have achieved a **perfect check50 score** and pass all tests at the time of submission._
 
 - Week 1
   - [hello](./week-1/me/hello.c)
@@ -39,6 +39,11 @@ The problem files for each are in a separate text file in the same folder it's p
   - [readability](./week-2/readability/readability.c)
   - [caesar](./week-2/caesar/caesar.c)
   - [substitution](./week-2/substitution/substitution.c)
+- Week 3
+  - [sort](./week-3/sort/answers.txt)
+  - [plurality](./week-3/plurality/plurality.c)
+  - [runoff](./week-3/runoff/runoff.c)
+  - [tideman](./week-3/tideman/tideman.c)
 
 - _Future weeks and assignments as they are completed_
 
@@ -51,7 +56,7 @@ To discuss problems, use the comments section of the file or the [discussions](h
 - [ ] Week 0
 - [x] Week 1
 - [x] Week 2
-- [ ] Week 3
+- [x] Week 3
 - [ ] Week 4
 - [ ] Week 5
 - [ ] Week 6
