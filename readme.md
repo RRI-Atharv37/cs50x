@@ -44,6 +44,11 @@ _All the files in this repository have achieved a **perfect check50 score** and 
   - [plurality](./week-3/plurality/plurality.c)
   - [runoff](./week-3/runoff/runoff.c)
   - [tideman](./week-3/tideman/tideman.c)
+- Week 4
+  - [volume](./week-4/volume/volume.c)
+  - [filter-less](./week-4/filter-less/helpers.c)
+  - [filter-more](./week-4/filter-more/helpers.c)
+  - [recover](./week-4/recover/recover.c)
 
 - _Future weeks and assignments as they are completed_
 
@@ -57,7 +62,7 @@ To discuss problems, use the comments section of the file or the [discussions](h
 - [x] Week 1
 - [x] Week 2
 - [x] Week 3
-- [ ] Week 4
+- [x] Week 4
 - [ ] Week 5
 - [ ] Week 6
 - [ ] Week 7
